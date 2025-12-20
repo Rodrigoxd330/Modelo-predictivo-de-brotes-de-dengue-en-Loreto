@@ -43,7 +43,7 @@ El análisis de los modelos indica que la dinámica reciente de la enfermedad es
 3. **Estacionalidad:** Las variables `semana_sin` y `semana_cos` confirman la fuerte dependencia con los ciclos climáticos anuales.
 4. **Factores Bioclimáticos:** La variable `rango_termico` y la `precip_acum_4sem` aparecen como variables de soporte clave para el desarrollo del vector.
 
-## 👥 Autores (Grupo 2)
+## 👥 Autores
 * Reátegui D.
 * Avila B.
 * Chang R.
